@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JAVASCRIPT</title>
+</head>
+<body>
+    <form action="32formValidation.html">
+        <div class="form">
+        Username -: <input type="text" name="username" id="n1"><br></br>
+        Password -: <input type="password" name="password" id="n2"><br></br>
+        <input type="submit" value="Log in" onclick="return mydata()">
+        </div>
+    </form>
+    <script>
+        function mydata(){
+            var a = document.getElementById("n1").value;
+            var b = document.getElementById("n2").value;
+            if (a=="" || b==""){
+                alert("USERNAME and PASSWORD must be filled out");
+                return false;
+            }
+        }
+    </script>
+</body>
+</html>

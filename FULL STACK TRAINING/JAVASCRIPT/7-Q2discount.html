@@ -1,0 +1,30 @@
+//member or NOT
+//member spending over 100 get discount of 10%
+//non-member spending over 150 get discount of 5%
+//others get no discount
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JAVASCRIPT</title>
+</head>
+<body>
+    <script>
+        let isMember = true;
+        let SpendAmount = 100;
+        if (isMember) {
+            if(SpendAmount >= 100){
+                document.write("DISCOUNT IS 10%");
+            }else{
+                document.write("NO DISCOUNT");
+            }
+        }else {
+            if(SpendAmount >= 150){
+                document.write("DISCOUNT IS 5%");
+            } else{
+                document.write("NO DISCOUNT");
+            }
+        }
+    </script>
+</body>
+</html>
+
